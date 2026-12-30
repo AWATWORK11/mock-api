@@ -1,0 +1,9 @@
+{
+  "ssn": "444556666",
+  "periodMonths": 24,
+  "claims": [
+    {"claimID": "CLM-200201", "claimDate": "2025-05-09", "amount": 4000, "type": "Medical"},
+    {"claimID": "CLM-200202", "claimDate": "2026-10-21", "amount": 5000, "type": "Baggage Loss"}
+  ],
+  "totalClaims": 9000
+}
