@@ -1,0 +1,9 @@
+{
+  "ssn": "222334444",
+  "periodMonths": 24,
+  "claims": [
+    {"claimID": "CLM-200101", "claimDate": "2025-03-14", "amount": 12000, "type": "Medical"},
+    {"claimID": "CLM-200102", "claimDate": "2026-08-02", "amount": 13000, "type": "Trip Cancellation"}
+  ],
+  "totalClaims": 25000
+}

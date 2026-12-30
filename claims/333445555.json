@@ -1,0 +1,10 @@
+{
+  "ssn": "333445555",
+  "periodMonths": 24,
+  "claims": [
+    {"claimID": "CLM-300101", "claimDate": "2025-06-21", "amount": 10000, "type": "Medical"},
+    {"claimID": "CLM-300102", "claimDate": "2026-01-09", "amount": 15000, "type": "Baggage Loss"},
+    {"claimID": "CLM-300103", "claimDate": "2026-10-27", "amount": 10000, "type": "Trip Cancellation"}
+  ],
+  "totalClaims": 35000
+}
